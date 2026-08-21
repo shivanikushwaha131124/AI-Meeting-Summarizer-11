@@ -140,3 +140,7 @@ The application will open in the browser.
 - Python 3.10+
 - Valid Google Gemini API key
 - Internet connection
+
+## 🎥 Demo Video
+
+[Watch the Demo Video](https://drive.google.com/file/d/1xyJKpwADoOSFp-_XTBs4y5W1A88khq5_/view?usp=sharing)
