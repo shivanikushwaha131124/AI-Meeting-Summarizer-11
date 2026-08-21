@@ -73,39 +73,70 @@ Meeting-Summarizer/
 └── README.md
 ```
 ## ⚙️ Setup & Installation
-1. Clone the repository
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd Meeting-Summarizer
-2. Create a virtual environment
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/shivanikushwaha131124/AI-Meeting-Summarizer-11
+cd AI-Meeting-Summarizer-11
+```
+
+### 2. Create a virtual environment
+
+```bash
 python -m venv .venv
-3. Activate the virtual environment
+```
+
+### 3. Activate the virtual environment
 
 Windows:
 
+```bash
 .venv\Scripts\activate
-4. Install dependencies
+```
+
+### 4. Install dependencies
+
+```bash
 pip install -r requirements.txt
-5. Configure Gemini API Key
+```
 
-Create a .env file in the project root and add:
+### 5. Configure Gemini API Key
+
+Create a `.env` file in the project root and add:
+
+```env
 GEMINI_API_KEY=your_gemini_api_key_here
+```
 
-Replace your_gemini_api_key_here with a valid Gemini API key.
+Replace `your_gemini_api_key_here` with a valid Gemini API key.
 
-Important: Do not upload the .env file or your actual API key to GitHub.
+**Important:** Do not upload the `.env` file or your actual API key to GitHub.
 
-6. Start the FastAPI Backend
+### 6. Start the FastAPI Backend
+
+Open **Terminal 1** and run:
+
+```bash
+.venv\Scripts\activate
 uvicorn backend.main:app --reload
-7. Start the Streamlit Application
+```
 
-Open a new terminal and run:
+Keep this terminal running.
 
+### 7. Start the Streamlit Application
+
+Open a **new Terminal 2** and run:
+
+```bash
 .venv\Scripts\activate
 streamlit run streamlit_app.py
+```
 
 The application will open in the browser.
 
 ## 📌 Requirements
+
 - Python 3.10+
 - Valid Google Gemini API key
 - Internet connection
