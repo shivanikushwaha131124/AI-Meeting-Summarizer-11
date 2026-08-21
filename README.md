@@ -88,7 +88,6 @@ pip install -r requirements.txt
 5. Configure Gemini API Key
 
 Create a .env file in the project root and add:
-
 GEMINI_API_KEY=your_gemini_api_key_here
 
 Replace your_gemini_api_key_here with a valid Gemini API key.
