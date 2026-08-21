@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.m4a
+*.mp4
+.vscode/
+.idea/
+test_gemini.py
